@@ -8,7 +8,7 @@
 
 ```bash
 # 1. 克隆
-git clone https://github.com/<USER>/eth-rpc-starter.git
+git clone https://github.com/0xFFFForge/eth-rpc-starter.git
 cd eth-rpc-starter
 
 # 2. 装依赖（如果没有 venv）
